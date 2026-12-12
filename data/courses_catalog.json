@@ -1,0 +1,82 @@
+[
+  {
+    "course_code": "CS-101",
+    "title": "Introduction to Computer Science and Python",
+    "department": "Computer Science",
+    "credits": 4,
+    "prerequisites": "None",
+    "semester": "Fall & Spring",
+    "instructor": "Dr. Elena Vance",
+    "description": "Covers algorithmic thinking, Python programming fundamentals, control flow, functions, recursion, basic data structures, and file processing with weekly programming labs."
+  },
+  {
+    "course_code": "CS-240",
+    "title": "Data Structures and Algorithms",
+    "department": "Computer Science",
+    "credits": 4,
+    "prerequisites": "CS-101 with a grade of C or better",
+    "semester": "Fall & Spring",
+    "instructor": "Prof. Marcus Thorne",
+    "description": "Examines linked lists, stacks, queues, trees, balanced BSTs, heaps, hash tables, graphs, sorting algorithms, dynamic programming, and asymptotic complexity analysis."
+  },
+  {
+    "course_code": "CS-315",
+    "title": "Database Management Systems",
+    "department": "Computer Science",
+    "credits": 3,
+    "prerequisites": "CS-240",
+    "semester": "Fall",
+    "instructor": "Dr. Priya Nair",
+    "description": "Focuses on relational algebra, SQL query optimization, schema normalization, indexing (B+ trees), transaction concurrency control, and NoSQL document stores."
+  },
+  {
+    "course_code": "DS-320",
+    "title": "Applied Machine Learning",
+    "department": "Data Science",
+    "credits": 3,
+    "prerequisites": "CS-240 and MATH-210 (Linear Algebra)",
+    "semester": "Spring",
+    "instructor": "Dr. Arvind Kulkarni",
+    "description": "Covers supervised and unsupervised learning including regression, decision trees, random forests, SVMs, clustering, neural networks, cross-validation, and model evaluation."
+  },
+  {
+    "course_code": "DS-410",
+    "title": "Natural Language Processing and LLMs",
+    "department": "Data Science",
+    "credits": 3,
+    "prerequisites": "DS-320",
+    "semester": "Fall",
+    "instructor": "Dr. Sophia Lin",
+    "description": "Explores tokenization, word and sentence embeddings, vector databases, transformer architectures, retrieval-augmented generation (RAG), prompt engineering, and hallucination mitigation."
+  },
+  {
+    "course_code": "MATH-210",
+    "title": "Linear Algebra for Data and Engineering",
+    "department": "Mathematics",
+    "credits": 3,
+    "prerequisites": "MATH-102 (Calculus II)",
+    "semester": "Fall & Spring",
+    "instructor": "Dr. Henrik Lindqvist",
+    "description": "Covers vector spaces, matrix decompositions, eigenvalues and eigenvectors, orthogonality, singular value decomposition (SVD), and applications to dimensionality reduction."
+  },
+  {
+    "course_code": "BUS-205",
+    "title": "Business Analytics and Visualization",
+    "department": "Business Administration",
+    "credits": 3,
+    "prerequisites": "STAT-110",
+    "semester": "Fall & Spring",
+    "instructor": "Prof. Claire Donovan",
+    "description": "Teaches descriptive and predictive business analytics using Excel, SQL, and Tableau dashboards to support data-driven operational and marketing decisions."
+  },
+  {
+    "course_code": "ENG-215",
+    "title": "Technical and Scientific Writing",
+    "department": "English",
+    "credits": 3,
+    "prerequisites": "ENG-101",
+    "semester": "Spring",
+    "instructor": "Dr. Samuel Okafor",
+    "description": "Trains students in writing clear technical specifications, research proposals, API documentation, reproducibility reports, and executive summaries."
+  }
+]
